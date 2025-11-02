@@ -1,0 +1,44 @@
+# File: pubspec.yaml
+# Deskripsi: Daftarkan semua library pihak ketiga di sini.
+name: xxiapp
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0' # Sesuaikan dengan versi SDK Anda jika perlu
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core GetX untuk State Management, Routing, dan Dependency Injection
+  get: ^4.6.6
+
+  # Untuk mengambil lokasi GPS pengguna
+  geolocator: ^11.0.0
+
+  # Untuk font kustom yang elegan seperti di desain
+  google_fonts: ^6.2.1
+
+  # Untuk menampilkan ikon SVG (Google, Facebook)
+  flutter_svg: ^2.0.10+1
+
+  cupertino_icons: ^1.0.2
+  font_awesome_flutter: ^10.12.0
+  geocoding: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # PENTING: Ini mendaftarkan gambar Anda
+  # Pastikan Anda punya folder assets/images/skyline.png
+  assets:
+    - assets/images/
+    # - assets/icons/
+
